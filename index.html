@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Julia Bueno · portfólio UGC</title>
-<meta name="description" content="Julia Bueno, UGC creator de beleza, skincare, cabelo, moda, casa, fitness, suplementos e maternidade. Vídeos com gancho pensado pro seu produto.">
+<meta name="description" content="Julia Bueno, UGC creator de beleza, wellness, maternidade e casa. Vídeos com gancho pensado pro seu produto.">
 
 <!-- Prévia do link (WhatsApp, Instagram...). -->
 <meta property="og:title" content="Julia Bueno · portfólio UGC">
@@ -15,231 +15,233 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
 
 <style>
+/* Cores Pantone */
 :root{
-  --creme:#F6EEDC; --creme2:#FBF6EA; --amarelo:#F2B416; --verm:#E5482A; --preto:#151515; --cinza:#5D574C;
+  --coco:#F0EDE5;     /* Coconut Milk 11-0608 */
+  --coco2:#E6E1D5;    /* Coconut Milk um tom abaixo (listras das lacunas) */
+  --azul:#403F6F;     /* Navy Blue 19-3832 (aprox.) */
+  --sangue:#403F6F;   /* Navy Blue (destaques) */
+  --nuvem:#F3E0A0;    /* Butter Yellow (aprox.) */
   --bs:'Big Shoulders Display', Impact, sans-serif;
   --serif:'Fraunces', Georgia, serif;
+  --elegante:'Playfair Display', Georgia, serif;
   --mao:'Caveat', cursive;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:hidden}
-body{font-family:'Inter',system-ui,sans-serif;font-size:15px;line-height:1.6;color:var(--preto);background:var(--creme);overflow-x:hidden}
+body{font-family:'Inter',system-ui,sans-serif;font-size:15px;line-height:1.6;color:var(--azul);background:var(--coco);overflow-x:hidden}
 img,video,svg{display:block;max-width:100%}
 a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
 section{scroll-margin-top:76px;position:relative}
-.kicker{display:block;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--verm);margin-bottom:12px}
-h2{font-family:var(--serif);font-weight:700;font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.01em}
+.kicker{display:block;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--azul);margin-bottom:12px}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.01em;color:var(--sangue)}
 h3{font-family:var(--serif);font-weight:700}
-.mao{font-family:var(--mao);font-weight:700;color:var(--verm);font-size:1.2em;position:relative;white-space:nowrap;display:inline-block;line-height:1}
+.mao{font-family:var(--mao);font-weight:700;color:var(--azul);font-size:1.2em;position:relative;white-space:nowrap;display:inline-block;line-height:1}
 .mao svg{position:absolute;left:-4%;bottom:-.22em;width:108%;height:.4em;overflow:visible}
 
 /* botões em pílula */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:999px;font:700 14px/1 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:2px solid var(--preto);cursor:pointer;transition:transform .15s ease, box-shadow .15s ease;white-space:nowrap}
-.btn:hover{transform:translateY(-2px);box-shadow:0 4px 0 var(--preto)}
-.btn-am{background:var(--amarelo);color:var(--preto)}
-.btn-pr{background:var(--preto);color:var(--creme2)}
-.btn-ct{background:transparent;color:var(--preto)}
-.btn-br{background:var(--creme2);color:var(--preto)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:999px;font:700 14px/1 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);box-shadow:0 4px 0 var(--azul)}
+.btn-am{background:var(--sangue);color:var(--coco)}
+.btn-pr{background:var(--nuvem);color:var(--azul)}
+.btn-ct{background:transparent;color:var(--azul);border-color:var(--azul)}
 
 /* lacunas listradas */
 .ph{width:100%;height:100%;min-height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:18px;text-align:center;
-  background:repeating-linear-gradient(-45deg,#EFE3C8 0 12px,#FBF6EA 12px 24px);border:2px dashed var(--cinza);border-radius:inherit;color:var(--cinza);font-size:13px;line-height:1.4;font-weight:500}
-.ph svg{width:30px;height:30px;stroke:var(--cinza)}
+  background:repeating-linear-gradient(-45deg,var(--coco2) 0 12px,var(--coco) 12px 24px);border:2px dashed var(--azul);border-radius:inherit;color:var(--azul);font-size:13px;line-height:1.4;font-weight:500}
+.ph svg{width:30px;height:30px;stroke:var(--azul)}
 .ph-texto{display:flex;align-items:center;gap:10px;padding:12px 14px;margin:8px 0;border-radius:10px;
-  background:repeating-linear-gradient(-45deg,#EFE3C8 0 10px,#FBF6EA 10px 20px);border:2px dashed var(--cinza);color:var(--cinza);font-size:13px;line-height:1.4;font-weight:500}
+  background:repeating-linear-gradient(-45deg,var(--coco2) 0 10px,var(--coco) 10px 20px);border:2px dashed var(--azul);color:var(--azul);font-size:13px;line-height:1.4;font-weight:500}
 .ph-texto::before{content:"✎";font-size:16px}
-.escuro .ph,.escuro .ph-texto{background:repeating-linear-gradient(-45deg,#2a2723 0 10px,#1d1b19 10px 20px);color:#E9E1CF;border-color:#8a8172}
-.escuro .ph svg{stroke:#E9E1CF}
 
 /* ---------- MENU ---------- */
-.topo{position:sticky;top:0;z-index:50;background:var(--creme);border-bottom:2px solid var(--preto)}
+.topo{position:sticky;top:0;z-index:50;background:var(--coco);border-bottom:2px solid var(--nuvem)}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:24px}
-.logo{font-family:var(--bs);font-weight:900;font-size:28px;text-transform:uppercase;text-decoration:none;letter-spacing:.02em;line-height:1}
-.logo span{color:var(--verm)}
+.logo{font-family:var(--elegante);font-weight:700;font-size:26px;text-decoration:none;line-height:1;color:var(--azul)}
+.logo i{font-style:italic;color:var(--sangue)}
+.logo span{color:var(--sangue);font-family:'Inter',sans-serif;font-size:.8em}
 .menu{display:flex;align-items:center;gap:26px;list-style:none}
-.menu a:not(.btn){font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
-.menu a:not(.btn):hover{color:var(--verm)}
+.menu a:not(.btn){font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;white-space:nowrap;color:var(--azul)}
+.menu a:not(.btn):hover{color:var(--sangue)}
 .menu .btn{padding:11px 18px;font-size:13px}
-.burger{display:none;width:44px;height:44px;border:2px solid var(--preto);border-radius:999px;background:var(--amarelo);cursor:pointer;align-items:center;justify-content:center;font-size:18px;font-weight:700}
+.burger{display:none;width:44px;height:44px;border:0;border-radius:999px;background:var(--sangue);color:var(--coco);cursor:pointer;align-items:center;justify-content:center;font-size:18px;font-weight:700}
 
 /* ---------- CAPA ---------- */
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding-block:56px 80px}
 .hero-txt{position:relative}
-.hero-nome{font-family:var(--bs);font-weight:900;text-transform:uppercase;font-size:clamp(76px,10.5vw,148px);line-height:.84;letter-spacing:-.005em}
+.hero-nome{font-family:var(--elegante);font-weight:700;font-size:clamp(68px,9vw,128px);line-height:.95;letter-spacing:-.015em;color:var(--azul)}
 .hero-nome span{display:block}
-.pincelada{width:min(420px,90%);height:34px;margin:10px 0 22px}
-.hero-linha{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.3;margin-bottom:10px}
-.hero-frase{font-size:16px;color:var(--cinza);max-width:500px;margin-bottom:26px}
+.hero-nome span:nth-child(2){font-style:italic;color:var(--sangue);padding-left:.35em}
+.pincelada{width:min(420px,90%);height:30px;margin:12px 0 22px}
+.hero-linha{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.3;margin-bottom:10px;color:var(--sangue)}
+.hero-frase{font-size:16px;color:var(--azul);max-width:500px;margin-bottom:26px}
 .provas{display:flex;gap:30px;margin-bottom:30px;flex-wrap:wrap}
-.provas div{border-left:3px solid var(--verm);padding-left:12px}
-.provas strong{display:block;font-family:var(--bs);font-size:34px;line-height:1;text-transform:uppercase}
-.provas span{font-size:13px;color:var(--cinza);font-weight:500}
+.provas div{border-left:3px solid var(--azul);padding-left:12px}
+.provas strong{display:block;font-family:var(--bs);font-size:34px;line-height:1;text-transform:uppercase;color:var(--sangue)}
+.provas span{font-size:13px;color:var(--azul);font-weight:500}
 .botoes{display:flex;gap:12px;flex-wrap:wrap}
-.selo{position:absolute;width:132px;height:132px;top:-8px;right:0}
-.selo .gira{width:100%;height:100%;animation:girar 22s linear infinite}
-.selo .miolo{position:absolute;inset:30%;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;line-height:1}
 .hero-foto{position:relative;padding:28px}
 .hero-foto .blob{position:absolute;inset:-4% -6% -2% -4%;width:110%;height:106%;z-index:0}
-.foto-frame{position:relative;z-index:2;aspect-ratio:4/5;border:3px solid var(--preto);border-radius:14px;overflow:hidden;background:var(--creme2)}
-.foto-frame img{width:100%;height:100%;object-fit:cover}
-.hero-foto .olho{position:absolute;z-index:3;width:120px;top:-6px;right:-10px;transform:rotate(-10deg)}
-.hero-foto .risco{position:absolute;z-index:3;width:190px;bottom:4px;left:-34px}
+.foto-frame{position:relative;z-index:2;aspect-ratio:4/5;border:3px solid var(--azul);border-radius:14px;overflow:hidden;background:var(--coco)}
+.foto-frame img{width:100%;height:100%;object-fit:cover;object-position:center}
+#fotoSobre img{object-position:center 80%}
 .hero-foto .pontos{position:absolute;z-index:1;width:110px;bottom:-14px;right:-14px}
 
 /* ---------- SOBRE ---------- */
 .sobre{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center;padding-block:40px 80px}
 .sobre-foto{position:relative;padding-left:22px}
-.sobre-foto::before{content:"";position:absolute;left:0;top:10%;bottom:10%;width:22px;background:var(--verm);border-radius:6px 0 0 6px}
+.sobre-foto::before{content:"";position:absolute;left:0;top:10%;bottom:10%;width:22px;background:var(--azul);border-radius:6px 0 0 6px}
 .sobre-foto .foto-frame{aspect-ratio:4/5}
-.sobre-foto .coroa{position:absolute;z-index:3;width:96px;top:-38px;left:40%;transform:rotate(-8deg)}
 .sobre-txt p{font-size:16px;margin-top:14px;max-width:560px}
-.sobre-txt .assinatura{font-family:var(--mao);font-size:40px;font-weight:700;color:var(--preto);margin-top:16px;line-height:1}
-.sobre-rodape{display:flex;align-items:center;gap:22px;margin-top:22px;flex-wrap:wrap}
-.selo-metodo{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:2px solid var(--preto);border-radius:999px;background:var(--creme2);font-size:13px;font-weight:600}
-.selo-metodo b{color:var(--verm)}
-.circulo-am{width:118px;height:118px;border-radius:50%;background:var(--amarelo);border:2px solid var(--preto);display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.3;transform:rotate(-12deg);flex:0 0 auto}
+.sobre-txt .assinatura{font-family:var(--mao);font-size:40px;font-weight:700;color:var(--sangue);margin-top:16px;line-height:1}
 
-.faixa-preta{background:var(--preto);color:var(--creme2);padding:64px 0}
-.faixa-preta h2{color:var(--creme2);margin-bottom:36px}
-.faixa-preta h2 .mao{color:var(--amarelo)}
+.faixa-nuvem{background:var(--nuvem);color:var(--azul);padding:64px 0}
+.faixa-nuvem h2{color:var(--azul);margin-bottom:36px}
+.faixa-nuvem h2 .mao{color:var(--sangue)}
 .difs{display:grid;grid-template-columns:repeat(3,1fr)}
-.dif{padding:0 28px;border-left:1px solid rgba(251,246,234,.28)}
+.dif{padding:0 28px;border-left:1px solid rgba(64,63,111,.35)}
 .dif:first-child{border-left:0;padding-left:0}
-.dif svg{width:40px;height:40px;stroke:var(--amarelo);margin-bottom:14px}
-.dif h3{font-size:22px;line-height:1.2;margin-bottom:8px;color:var(--creme2)}
-.dif p{font-size:15px;color:#E9E1CF}
-.numeros{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;padding-top:32px;border-top:1px solid rgba(251,246,234,.28)}
-.numeros strong{display:block;font-family:var(--bs);font-size:56px;line-height:1;color:var(--amarelo);text-transform:uppercase}
-.numeros span{font-size:14px;color:#E9E1CF}
+.dif svg{width:40px;height:40px;stroke:var(--sangue);margin-bottom:14px}
+.dif h3{font-size:22px;line-height:1.2;margin-bottom:8px;color:var(--azul)}
+.dif p{font-size:15px;color:var(--azul)}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;padding-top:32px;border-top:1px solid rgba(64,63,111,.35)}
+.numeros strong{display:block;font-family:var(--bs);font-size:56px;line-height:1;color:var(--sangue);text-transform:uppercase}
+.numeros span{font-size:14px;color:var(--azul)}
 
 /* faixa de marcas */
-.faixa-marcas{background:var(--creme2);border-bottom:2px solid var(--preto);overflow:hidden;padding:18px 0}
+.faixa-marcas{background:var(--coco);border-bottom:2px solid var(--nuvem);overflow:hidden;padding:18px 0}
 .trilho{display:flex;width:max-content;animation:rolar 50s linear infinite}
 .trilho ul{display:flex;align-items:center;list-style:none}
-.trilho li{display:flex;align-items:center;font-family:var(--bs);font-weight:900;font-size:28px;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap;color:var(--preto)}
-.trilho li::after{content:"✸";color:var(--verm);font-size:22px;margin:0 26px}
+.trilho li{display:flex;align-items:center;font-family:var(--bs);font-weight:900;font-size:28px;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap;color:var(--sangue)}
+.trilho li::after{content:"✸";color:var(--azul);font-size:22px;margin:0 26px}
 .trilho img{height:34px;width:auto}
 
 /* ---------- DESTAQUES ---------- */
-.destaques{display:grid;grid-template-columns:.8fr 2fr;gap:56px;align-items:center;padding-block:90px}
-.ondinha{width:150px;height:22px;margin:16px 0 18px}
-.destaques-intro p{color:var(--cinza);margin-bottom:24px}
-.dest-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:22px;align-items:end}
+.destaques{padding-block:90px}
+.destaques-intro{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:36px;flex-wrap:wrap}
+.destaques-intro p{color:var(--azul);margin-bottom:16px;max-width:380px}
+.ondinha{width:150px;height:22px;margin-top:14px}
+.dest-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;align-items:start}
 .vcard{min-width:0}
-.vbox{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:var(--preto);cursor:pointer;outline-offset:4px}
+.vbox{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:var(--azul);cursor:pointer;outline-offset:4px}
 .vbox video{width:100%;height:100%;object-fit:cover}
-.vbox[data-vazio]{cursor:default;background:var(--creme2)}
-.vbox .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(251,246,234,.92);display:flex;align-items:center;justify-content:center;pointer-events:none;transition:opacity .2s}
-.vbox .play svg{width:20px;height:20px;fill:var(--preto);margin-left:3px}
+.vbox[data-vazio]{cursor:default;background:var(--coco)}
+.vbox .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(240,237,229,.92);display:flex;align-items:center;justify-content:center;pointer-events:none;transition:opacity .2s}
+.vbox .play svg{width:20px;height:20px;fill:var(--sangue);margin-left:3px}
 .vbox.tocando .play{opacity:0}
-.moldura{border:7px solid var(--verm);border-radius:20px;padding:0;background:var(--verm)}
-.moldura.c1{border-color:var(--preto);background:var(--preto)}
-.moldura.c2{border-color:var(--amarelo);background:var(--amarelo)}
-.res{position:absolute;z-index:2;top:12px;left:12px;background:var(--amarelo);color:var(--preto);border:2px solid var(--preto);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-.cap{margin-top:14px;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;line-height:1.3}
-.cap .seta{color:var(--verm)}
+.moldura{border:7px solid var(--azul);border-radius:20px;background:var(--azul)}
+.moldura.c1{border-color:var(--nuvem);background:var(--nuvem)}
+.moldura.c2{border-color:var(--azul);background:var(--azul)}
+.res{position:absolute;z-index:2;top:12px;left:12px;background:var(--sangue);color:var(--coco);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.cap{margin-top:14px;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;line-height:1.3;color:var(--azul)}
+.cap .seta{color:var(--sangue)}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-.tags span{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;border:1.5px solid var(--preto);background:var(--creme2)}
-.tags .falta{border-style:dashed;color:var(--cinza)}
+.tags span{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;border:1.5px solid var(--azul);color:var(--azul)}
+.tags .falta{border-style:dashed}
 
 /* ---------- NICHOS ---------- */
 .nichos{padding-block:20px 90px}
 .nichos-topo{max-width:640px;margin-bottom:28px}
 .tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
-.tab{padding:10px 18px;border-radius:999px;border:2px solid var(--preto);background:transparent;font:700 13px/1 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;color:var(--preto)}
-.tab:hover{background:var(--creme2)}
-.tab[aria-selected="true"]{background:var(--amarelo)}
+.tab{padding:10px 20px;border-radius:999px;border:2px solid var(--azul);background:transparent;font:700 13px/1 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;color:var(--azul)}
+.tab:hover{background:rgba(243,224,160,.35)}
+.tab[aria-selected="true"]{background:var(--sangue);border-color:var(--sangue);color:var(--coco)}
 .nicho-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.nicho-grid .vbox{border:3px solid var(--preto)}
+.nicho-grid .vbox{border:3px solid var(--nuvem)}
 .nicho-grid .cap{font-size:13px}
-.aviso{margin-top:18px;font-size:13px;color:var(--cinza);display:flex;gap:8px;align-items:center}
-.aviso::before{content:"!";width:20px;height:20px;border-radius:50%;background:var(--verm);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:12px}
+.aviso{margin-top:18px;font-size:13px;color:var(--azul);display:flex;gap:8px;align-items:center}
+.aviso::before{content:"!";width:20px;height:20px;border-radius:50%;background:var(--sangue);color:var(--coco);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:12px}
 
 /* ---------- O QUE AS MARCAS FALAM ---------- */
-.falam{background:var(--verm);color:var(--preto);padding:80px 0;overflow:hidden}
-.falam h2{color:#fff;display:flex;align-items:flex-start;gap:12px}
-.falam h2 .aspas{font-size:96px;line-height:.7;color:var(--creme2)}
+.falam{background:var(--azul);color:var(--coco);padding:80px 0;overflow:hidden}
+.falam h2{color:var(--coco);display:flex;align-items:flex-start;gap:12px}
+.falam h2 .aspas{font-size:96px;line-height:.7}
 .falam-topo{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:40px}
-.selo-branco{width:120px;height:120px;flex:0 0 auto;position:relative}
-.selo-branco .gira{width:100%;height:100%;animation:girar 20s linear infinite}
-.selo-branco .miolo{position:absolute;inset:30%;display:flex;align-items:center;justify-content:center;color:var(--verm);font-size:26px}
-.depos{display:grid;grid-template-columns:repeat(3,1fr)}
-.depo{padding:0 28px;border-left:2px solid rgba(21,21,21,.35)}
+.feedback-mao{font-family:var(--mao);font-weight:700;font-size:64px;line-height:1;color:var(--coco);transform:rotate(-6deg)}
+.depos{display:grid;grid-template-columns:repeat(3,1fr);align-items:center}
+.depo{padding:0 28px;border-left:2px solid rgba(240,237,229,.35)}
 .depo:first-child{border-left:0;padding-left:0}
-.depo blockquote{font-family:var(--serif);font-size:19px;line-height:1.45;font-weight:600;color:var(--preto)}
-.depo .ph-texto{background:repeating-linear-gradient(-45deg,#f08a72 0 10px,#ee7a5f 10px 20px);color:var(--preto);border-color:var(--preto);min-height:110px}
-.depo img{border-radius:10px;border:2px solid var(--preto)}
-.depo-marca{display:inline-block;margin-top:16px;background:var(--preto);color:var(--amarelo);padding:5px 12px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-.depo-det{display:block;font-size:14px;margin-top:6px;color:var(--preto)}
-.atendidas{margin-top:56px;padding-top:28px;border-top:2px solid var(--preto)}
-.atendidas .kicker{color:var(--preto)}
+.depo blockquote{font-family:var(--serif);font-size:19px;line-height:1.45;font-weight:600;color:var(--coco)}
+.depo .ph-texto{background:repeating-linear-gradient(-45deg,#1b5a92 0 10px,var(--azul) 10px 20px);color:var(--coco);border-color:var(--coco);min-height:110px}
+.depo img{width:100%;border-radius:12px;border:2px solid var(--coco);cursor:zoom-in}
+.depo-marca{display:inline-block;margin-top:16px;border:2px solid var(--coco);color:var(--coco);padding:4px 12px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.depo-det{display:block;font-size:14px;margin-top:6px;color:var(--coco)}
+.atendidas{margin-top:56px;padding-top:28px;border-top:2px solid rgba(240,237,229,.5)}
+.atendidas .kicker{color:var(--coco)}
 .atendidas ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 0}
-.atendidas li{font-family:var(--bs);font-weight:900;font-size:28px;text-transform:uppercase;line-height:1.2}
-.atendidas li:not(:last-child)::after{content:"✸";color:var(--creme2);margin:0 14px;font-size:20px;vertical-align:middle}
+.atendidas li{font-family:var(--bs);font-weight:900;font-size:28px;text-transform:uppercase;line-height:1.2;color:var(--coco)}
+.atendidas li:not(:last-child):not(:nth-last-child(2))::after{content:"✸";color:var(--nuvem);margin:0 14px;font-size:20px;vertical-align:middle}
+.atendidas li.entre{margin-left:14px;font-family:var(--mao);font-weight:700;font-size:30px;text-transform:none;color:var(--nuvem)}
 
 /* ---------- CONTATO ---------- */
 .contato{padding-block:90px 70px}
 .contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .contato-grid.sem-form{grid-template-columns:1fr}
-.contato-chamado p{color:var(--cinza);font-size:16px;margin:14px 0 26px;max-width:460px}
-.form{background:var(--creme2);border:2px solid var(--preto);border-radius:20px;padding:28px;box-shadow:6px 6px 0 var(--preto)}
-.form h3{font-size:22px;margin-bottom:16px}
+.contato-chamado p{color:var(--azul);font-size:16px;margin:14px 0 26px;max-width:460px}
+.form{background:var(--coco);border:2px solid var(--azul);border-radius:20px;padding:28px;box-shadow:6px 6px 0 var(--nuvem)}
+.form h3{font-size:22px;margin-bottom:16px;color:var(--sangue)}
 .campos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .campo{display:flex;flex-direction:column;gap:6px}
 .campo.largo{grid-column:1/-1}
 .campo label{font-size:13px;font-weight:600}
-.campo input{font:400 15px 'Inter',sans-serif;padding:12px 14px;border:2px solid var(--preto);border-radius:12px;background:#fff;color:var(--preto);width:100%}
-.campo input:focus{outline:3px solid var(--amarelo);outline-offset:1px}
+.campo input{font:400 15px 'Inter',sans-serif;padding:12px 14px;border:2px solid var(--azul);border-radius:12px;background:#fff;color:var(--azul);width:100%}
+.campo input:focus{outline:3px solid var(--nuvem);outline-offset:1px}
 .gotcha{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
 .form .btn{margin-top:18px;width:100%}
-.form-ok{font-family:var(--serif);font-size:24px;font-weight:700;padding:30px 0;text-align:center}
+.form-ok{font-family:var(--serif);font-size:24px;font-weight:700;padding:30px 0;text-align:center;color:var(--sangue)}
 .form-erro{margin-top:14px;font-size:14px}
 .form-erro .btn{margin-top:10px}
 .duvidas{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:72px}
-.duvida{border-top:3px solid var(--preto);padding-top:16px}
-.duvida h3{font-size:19px;line-height:1.25;margin-bottom:8px}
-.duvida p{font-size:14px;color:var(--cinza)}
+.duvida{border-top:3px solid var(--azul);padding-top:16px}
+.duvida h3{font-size:19px;line-height:1.25;color:var(--sangue)}
+.resposta-unica{margin-top:22px;font-family:var(--serif);font-size:20px;font-weight:600;color:var(--azul)}
+.resposta-unica .mao{color:var(--sangue)}
 
-.faixa-am{background:var(--amarelo);border-block:2px solid var(--preto);padding:64px 0;overflow:hidden}
-.faixa-am .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;position:relative}
-.faixa-am h2{max-width:640px}
-.faixa-am h2 .mao{color:var(--preto)}
-.faixa-am-acao{display:flex;align-items:center;gap:24px}
-.explosao{width:150px;height:150px;flex:0 0 auto}
+.faixa-sangue{background:var(--nuvem);color:var(--azul);padding:64px 0;overflow:hidden}
+.faixa-sangue .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px}
+.faixa-sangue h2{max-width:620px;color:var(--azul)}
+.faixa-sangue h2 .mao{color:var(--azul)}
+.faixa-acao{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.redes{display:flex;gap:14px}
+.redes a{width:52px;height:52px;border-radius:50%;background:var(--azul);color:var(--coco);display:flex;align-items:center;justify-content:center;transition:transform .15s}
+.redes a:hover{transform:translateY(-2px)}
+.redes svg{width:24px;height:24px}
 
-.rodape{background:var(--preto);color:var(--creme2);padding:40px 0 96px}
+.rodape{background:var(--azul);color:var(--coco);padding:40px 0 96px}
 .rodape .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.rodape .logo{color:var(--creme2);font-size:32px}
-.rodape p{font-size:14px;color:#E9E1CF}
+.rodape .logo{font-size:30px;color:var(--coco)}
+.rodape .logo i,.rodape .logo span{color:var(--nuvem)}
+.rodape p{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 
 /* WhatsApp fixo */
-.zap-fixo{position:fixed;right:18px;bottom:18px;z-index:60;width:54px;height:54px;border-radius:50%;background:var(--amarelo);border:2px solid var(--preto);display:flex;align-items:center;justify-content:center;box-shadow:3px 3px 0 var(--preto);transition:transform .15s}
+.zap-fixo{position:fixed;right:18px;bottom:18px;z-index:60;width:54px;height:54px;border-radius:50%;border:2px solid var(--coco);background:var(--sangue);color:var(--coco);display:flex;align-items:center;justify-content:center;box-shadow:3px 3px 0 var(--nuvem);transition:transform .15s}
 .zap-fixo:hover{transform:scale(1.06)}
 .zap-fixo svg{width:26px;height:26px}
 
 /* player grande */
-.lb{position:fixed;inset:0;z-index:100;background:rgba(21,21,21,.9);display:flex;align-items:center;justify-content:center;padding:24px}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(64,63,111,.94);display:flex;align-items:center;justify-content:center;padding:24px}
 .lb[hidden]{display:none}
-.lb video{height:min(88vh,860px);max-width:100%;aspect-ratio:9/16;border-radius:14px;background:#000;object-fit:contain}
-.lb-fechar{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;background:var(--amarelo);border:2px solid var(--preto);font-size:22px;font-weight:700;cursor:pointer;color:var(--preto)}
+.lb video,.lb img{max-height:88vh;max-width:100%;border-radius:14px;background:#000}
+.lb video{height:min(88vh,860px);aspect-ratio:9/16;object-fit:contain}
+.lb img{background:var(--coco);object-fit:contain}
+.lb-fechar{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;background:var(--sangue);border:0;font-size:22px;font-weight:700;cursor:pointer;color:var(--coco)}
 
-@keyframes girar{to{transform:rotate(360deg)}}
 @keyframes rolar{to{transform:translateX(-50%)}}
 
 /* ---------- RESPONSIVO ---------- */
 @media (max-width:1100px){
   .menu{display:none}
   .burger{display:flex}
-  .topo.aberto .menu{display:flex;flex-direction:column;align-items:flex-start;gap:16px;position:absolute;top:68px;left:0;right:0;background:var(--creme);padding:20px 24px 24px;border-bottom:2px solid var(--preto)}
+  .topo.aberto .menu{display:flex;flex-direction:column;align-items:flex-start;gap:16px;position:absolute;top:68px;left:0;right:0;background:var(--coco);padding:20px 24px 24px;border-bottom:2px solid var(--nuvem)}
 }
 @media (max-width:980px){
-  .destaques{grid-template-columns:1fr;gap:32px}
   .duvidas{grid-template-columns:repeat(2,1fr)}
   .nicho-grid{grid-template-columns:repeat(3,1fr)}
+  .dest-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:780px){
   .hero,.sobre,.contato-grid{grid-template-columns:1fr;gap:40px}
@@ -248,33 +250,29 @@ h3{font-family:var(--serif);font-weight:700}
   .sobre-foto{max-width:420px}
   .difs,.depos{grid-template-columns:1fr;gap:28px}
   .dif,.depo{border-left:0;padding:0}
-  .dif + .dif,.depo + .depo{border-top:1px solid rgba(128,120,104,.45);padding-top:24px}
-  .depo + .depo{border-top-color:rgba(21,21,21,.35)}
-  .faixa-am .wrap{flex-direction:column;align-items:flex-start}
+  .dif + .dif{border-top:1px solid rgba(64,63,111,.35);padding-top:24px}
+  .depo + .depo{border-top:2px solid rgba(240,237,229,.35);padding-top:24px}
+  .faixa-sangue .wrap{flex-direction:column;align-items:flex-start}
 }
 @media (max-width:520px){
   .wrap{padding:0 16px}
-  .logo{font-size:24px}
-  .hero-nome{font-size:clamp(64px,21vw,96px)}
-  .selo{width:96px;height:96px;top:-4px}
-  .selo .miolo{font-size:20px}
+  .logo{font-size:22px}
+  .hero-nome{font-size:clamp(58px,18vw,84px)}
   .hero-foto{padding:18px}
-  .hero-foto .olho{width:86px}
-  .hero-foto .risco{width:130px;left:-12px}
   .provas{gap:18px}
   .provas strong{font-size:28px}
   .botoes .btn{width:100%}
   .numeros{grid-template-columns:1fr;gap:18px}
-  .dest-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -16px;padding:0 16px 12px;scroll-padding:0 16px;align-items:flex-start}
+  .dest-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -16px;padding:0 16px 12px;scroll-padding:0 16px}
   .dest-grid .vcard{flex:0 0 74%;scroll-snap-align:start}
   .nicho-grid{grid-template-columns:repeat(2,1fr);gap:12px}
-  .duvidas{grid-template-columns:1fr}
+  .duvidas{grid-template-columns:1fr;gap:18px}
   .campos{grid-template-columns:1fr}
   .falam-topo{flex-direction:column;align-items:flex-start}
   .falam h2 .aspas{font-size:72px}
+  .feedback-mao{font-size:48px}
   .atendidas li{font-size:24px}
   .trilho li{font-size:24px}
-  .explosao{width:110px;height:110px}
   .contato-chamado .btn{width:100%}
 }
 @media (prefers-reduced-motion: reduce){
@@ -310,7 +308,7 @@ h3{font-family:var(--serif);font-weight:700}
   <!-- 2. SOBRE MIM -->
   <section id="sobre">
     <div class="wrap sobre" id="sobreBox"></div>
-    <div class="faixa-preta escuro"><div class="wrap" id="difsBox"></div></div>
+    <div class="faixa-nuvem"><div class="wrap" id="difsBox"></div></div>
   </section>
 
   <!-- faixa das marcas (não é seção) -->
@@ -328,7 +326,7 @@ h3{font-family:var(--serif);font-weight:700}
   <!-- 6. CONTATO -->
   <section id="contato">
     <div class="wrap contato" id="contatoBox"></div>
-    <div class="faixa-am"><div class="wrap" id="faixaAm"></div></div>
+    <div class="faixa-sangue"><div class="wrap" id="faixaSangue"></div></div>
   </section>
 </main>
 
@@ -336,9 +334,10 @@ h3{font-family:var(--serif);font-weight:700}
 
 <a class="zap-fixo" id="zapFixo" target="_blank" rel="noopener" aria-label="Falar comigo no WhatsApp"></a>
 
-<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Player de vídeo">
-  <button class="lb-fechar" id="lbFechar" aria-label="Fechar vídeo">✕</button>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Player">
+  <button class="lb-fechar" id="lbFechar" aria-label="Fechar">✕</button>
   <video id="lbVideo" controls playsinline></video>
+  <img id="lbImg" alt="" hidden>
 </div>
 
 <script>
@@ -352,38 +351,25 @@ const esc = (t) => String(t == null ? '' : t).replace(/[&<>"']/g, c => ({'&':'&a
 const slug = (t) => String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const podeHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 const semMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const faltando = []; // arquivos que ainda faltam (aparece no console)
+const faltando = [];
 
 /* ---------- ícones e desenhos ---------- */
 const ICO = {
   foto: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3l2-3h8l2 3h3v12H3z"/><circle cx="12" cy="13" r="4"/></svg>',
   video: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10.5 9.5v5l4-2.5z"/></svg>',
   play: '<svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>',
-  zap: '<svg viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8.5 19z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.3-2.3l.9-1-1-2z" fill="#151515" stroke-width="1"/></svg>',
+  zap: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8.5 19z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.3-2.3l.9-1-1-2z" fill="currentColor" stroke-width="1"/></svg>',
+  insta: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>',
+  tiktok: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.4 4.6 5 5"/></svg>',
   alvo: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/><path d="M21 3l-7 7"/></svg>',
   roteiro: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l4 4v16H6z"/><path d="M9 10h7M9 14h7M9 18h4"/><path d="M15 2v4h4"/></svg>',
   edicao: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M10 9v6l5-3z"/><path d="M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>'
 };
 const risco = (cor, w) => `<svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11 C40 3 80 15 120 8 S180 5 197 9" fill="none" stroke="${cor}" stroke-width="${w||4}" stroke-linecap="round"/></svg>`;
-const pinceladaSVG = `<svg class="pincelada" viewBox="0 0 400 34" preserveAspectRatio="none" aria-hidden="true"><path d="M8 22 C80 8 190 6 300 13 C340 16 372 19 392 15" fill="none" stroke="#E5482A" stroke-width="15" stroke-linecap="round"/><path d="M30 28 C120 20 230 20 360 24" fill="none" stroke="#E5482A" stroke-width="4" stroke-linecap="round" opacity=".7"/></svg>`;
-const blobSVG = `<svg class="blob" viewBox="0 0 400 420" preserveAspectRatio="none" aria-hidden="true"><path d="M52 78 C110 6 292 14 352 62 C402 104 392 236 370 300 C348 372 214 414 118 388 C40 366 6 262 18 178 C24 132 28 104 52 78Z" fill="#F2B416"/><path d="M340 40 C380 70 398 110 392 150" fill="none" stroke="#F2B416" stroke-width="14" stroke-linecap="round"/><path d="M22 300 C30 340 52 370 86 392" fill="none" stroke="#F2B416" stroke-width="10" stroke-linecap="round"/></svg>`;
-const olhoSVG = `<svg class="olho" viewBox="0 -14 120 100" aria-hidden="true"><path d="M8 42 Q60 -4 112 42 Q60 88 8 42Z" fill="#FBF6EA" stroke="#E5482A" stroke-width="5" stroke-linejoin="round"/><circle cx="60" cy="42" r="15" fill="#E5482A"/><circle cx="60" cy="42" r="6" fill="#151515"/><circle cx="65" cy="37" r="3" fill="#FBF6EA"/><g stroke="#E5482A" stroke-width="4" stroke-linecap="round"><path d="M22 28 L13 14"/><path d="M38 18 L33 2"/><path d="M60 14 L60 -3"/><path d="M82 18 L87 2"/><path d="M98 28 L107 14"/></g></svg>`;
-const riscoPretoSVG = `<svg class="risco" viewBox="0 0 200 50" aria-hidden="true"><path d="M10 34 C60 12 120 44 190 16" fill="none" stroke="#151515" stroke-width="13" stroke-linecap="round"/><path d="M24 42 C80 30 130 40 176 28" fill="none" stroke="#151515" stroke-width="3" stroke-linecap="round" opacity=".6"/></svg>`;
-const pontosSVG = (() => { let c = ''; for (let i = 0; i < 6; i++) for (let j = 0; j < 6; j++) c += `<circle cx="${8 + i * 18}" cy="${8 + j * 18}" r="3"/>`; return `<svg class="pontos" viewBox="0 0 106 106" fill="#151515" aria-hidden="true">${c}</svg>`; })();
-const coroaSVG = `<svg class="coroa" viewBox="0 0 120 70" aria-hidden="true"><path d="M12 60 L20 18 L42 44 L60 8 L78 44 L100 18 L108 60 Z" fill="none" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M14 60 Q60 52 106 60" fill="none" stroke="#151515" stroke-width="3"/><circle cx="20" cy="12" r="4" fill="#F2B416" stroke="#151515" stroke-width="2"/><circle cx="60" cy="3" r="4" fill="#E5482A" stroke="#151515" stroke-width="2"/><circle cx="100" cy="12" r="4" fill="#F2B416" stroke="#151515" stroke-width="2"/></svg>`;
-const ondinhaSVG = `<svg class="ondinha" viewBox="0 0 150 22" aria-hidden="true"><path d="M3 12 q12 -14 24 0 t24 0 t24 0 t24 0 t24 0 t24 0" fill="none" stroke="#E5482A" stroke-width="4" stroke-linecap="round"/></svg>`;
-function seloSVG(texto, fundo, cor, id) {
-  return `<svg class="gira" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="${id}" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"/></defs><circle cx="100" cy="100" r="98" fill="${fundo}"/><circle cx="100" cy="100" r="92" fill="none" stroke="${cor}" stroke-width="1.5" opacity=".6"/><text font-family="Inter, sans-serif" font-weight="700" font-size="17" fill="${cor}" letter-spacing="1"><textPath href="#${id}" textLength="460" lengthAdjust="spacing">${esc(texto)}</textPath></text></svg>`;
-}
-function explosaoSVG() {
-  const p = []; const n = 14;
-  for (let i = 0; i < n * 2; i++) {
-    const a = Math.PI * i / n - Math.PI / 2;
-    const r = i % 2 ? 52 : 92 - ((i * 37) % 5) * 4;
-    p.push((100 + r * Math.cos(a)).toFixed(1) + ',' + (100 + r * Math.sin(a)).toFixed(1));
-  }
-  return `<svg class="explosao" viewBox="0 0 200 200" aria-hidden="true"><polygon points="${p.join(' ')}" fill="#E5482A" stroke="#151515" stroke-width="3" stroke-linejoin="round"/><text x="100" y="112" text-anchor="middle" font-family="'Big Shoulders Display', Impact, sans-serif" font-weight="900" font-size="34" fill="#FBF6EA">VENDE!</text></svg>`;
-}
+const pinceladaSVG = `<svg class="pincelada" viewBox="0 0 400 34" preserveAspectRatio="none" aria-hidden="true"><path d="M8 22 C80 8 190 6 300 13 C340 16 372 19 392 15" fill="none" stroke="#403F6F" stroke-width="13" stroke-linecap="round"/><path d="M30 28 C120 20 230 20 360 24" fill="none" stroke="#F3E0A0" stroke-width="4" stroke-linecap="round"/></svg>`;
+const blobSVG = `<svg class="blob" viewBox="0 0 400 420" preserveAspectRatio="none" aria-hidden="true"><path d="M52 78 C110 6 292 14 352 62 C402 104 392 236 370 300 C348 372 214 414 118 388 C40 366 6 262 18 178 C24 132 28 104 52 78Z" fill="#F3E0A0"/><path d="M340 40 C380 70 398 110 392 150" fill="none" stroke="#F3E0A0" stroke-width="14" stroke-linecap="round"/><path d="M22 300 C30 340 52 370 86 392" fill="none" stroke="#F3E0A0" stroke-width="10" stroke-linecap="round"/></svg>`;
+const pontosSVG = (() => { let c = ''; for (let i = 0; i < 6; i++) for (let j = 0; j < 6; j++) c += `<circle cx="${8 + i * 18}" cy="${8 + j * 18}" r="3"/>`; return `<svg class="pontos" viewBox="0 0 106 106" fill="#403F6F" aria-hidden="true">${c}</svg>`; })();
+const ondinhaSVG = `<svg class="ondinha" viewBox="0 0 150 22" aria-hidden="true"><path d="M3 12 q12 -14 24 0 t24 0 t24 0 t24 0 t24 0 t24 0" fill="none" stroke="#403F6F" stroke-width="4" stroke-linecap="round"/></svg>`;
 
 /* ---------- links de contato ---------- */
 function primeiroNome() { return (DADOS.nome || '').trim().split(/\s+/)[0]; }
@@ -394,10 +380,13 @@ function linkContato() {
     const comPais = num.length <= 11 ? '55' + num : num;
     return { href: `https://wa.me/${comPais}?text=${encodeURIComponent(msg)}`, rotulo: 'Chamar no WhatsApp →', tipo: 'whatsapp' };
   }
-  const assunto = 'Vídeos UGC pra minha marca';
-  return { href: `mailto:${DADOS.email}?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(msg)}`, rotulo: 'Mandar e-mail →', tipo: 'email' };
+  return { href: `mailto:${DADOS.email}?subject=${encodeURIComponent('Vídeos UGC pra minha marca')}&body=${encodeURIComponent(msg)}`, rotulo: 'Mandar e-mail →', tipo: 'email' };
 }
-function linkInstagram() { const u = String(DADOS.instagram || '').replace(/^@/, ''); return u ? `https://instagram.com/${encodeURIComponent(u)}` : ''; }
+function linkInstagram() {
+  const v = String(DADOS.instagram || '').trim();
+  if (!v) return '';
+  return /^https?:\/\//.test(v) ? v : `https://instagram.com/${encodeURIComponent(v.replace(/^@/, ''))}`;
+}
 
 /* ---------- lacunas, fotos e vídeos ---------- */
 function lacuna(tipo, dica) {
@@ -417,7 +406,6 @@ function foto(alvo, src, alt, dica) {
 
 function ehMp4(c) { return /\.mp4(\?.*)?$/i.test(String(c || '').trim()); }
 
-/* cria a caixa 9:16 do vídeo. opts: dica, autoplay */
 function caixaVideo(v, opts) {
   const box = document.createElement('div'); box.className = 'vbox';
   const vazio = (dica) => { box.innerHTML = ''; box.dataset.vazio = '1'; box.removeAttribute('role'); box.removeAttribute('tabindex'); box.removeAttribute('aria-label'); box.appendChild(lacuna('video', dica)); };
@@ -454,17 +442,26 @@ function caixaVideo(v, opts) {
   return box;
 }
 
-/* ---------- player grande ---------- */
+/* ---------- player grande (vídeo ou print ampliado) ---------- */
 let ultimoFoco = null;
-function abrirPlayer(v) {
-  const lb = $('#lb'), lv = $('#lbVideo');
+function abrirLb() {
   ultimoFoco = document.activeElement;
-  document.querySelectorAll('.vbox video').forEach(x => x.pause());
-  lv.src = v.video; lv.muted = false;
-  lb.hidden = false; document.body.style.overflow = 'hidden';
-  const p = lv.play(); if (p) p.catch(() => {});
+  $('#lb').hidden = false; document.body.style.overflow = 'hidden';
   $('#lbFechar').focus();
+}
+function abrirPlayer(v) {
+  const lv = $('#lbVideo');
+  document.querySelectorAll('.vbox video').forEach(x => x.pause());
+  $('#lbImg').hidden = true; lv.hidden = false;
+  lv.src = v.video; lv.muted = false;
+  abrirLb();
+  const p = lv.play(); if (p) p.catch(() => {});
   medirVideo(v.titulo);
+}
+function abrirPrint(src, alt) {
+  const im = $('#lbImg'); $('#lbVideo').hidden = true;
+  im.src = src; im.alt = alt; im.hidden = false;
+  abrirLb();
 }
 function fecharPlayer() {
   const lb = $('#lb'), lv = $('#lbVideo');
@@ -493,8 +490,12 @@ function medirVideo(titulo) {
 }
 
 /* ---------- seções ---------- */
+function nomeLogo() {
+  const p = esc(DADOS.nome).split(/\s+/);
+  return `${p[0]} <i>${p.slice(1).join(' ')}</i> <span>✸</span>`;
+}
 function montarMenu() {
-  $('#logo').innerHTML = `${esc(DADOS.nome)} <span>✸</span>`;
+  $('#logo').innerHTML = nomeLogo();
   const topo = $('#topo'), b = $('#burger');
   b.addEventListener('click', () => { const ab = topo.classList.toggle('aberto'); b.setAttribute('aria-expanded', ab); b.textContent = ab ? '✕' : '☰'; });
   document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => { topo.classList.remove('aberto'); b.setAttribute('aria-expanded', 'false'); b.textContent = '☰'; }));
@@ -505,7 +506,6 @@ function montarCapa() {
   const provas = (DADOS.provas || []).map(p => `<div><strong>${esc(p.numero)}</strong><span>${esc(p.texto)}</span></div>`).join('');
   $('#hero').innerHTML = `
     <div class="hero-txt">
-      <div class="selo" title="Brilho · aluno Rafa Chagas">${seloSVG('BRILHO ✸ ALUNO RAFA CHAGAS ✸ ', '#E5482A', '#FBF6EA', 'seloBrilho')}<span class="miolo" style="background:#FBF6EA;color:#E5482A">✸</span></div>
       <span class="kicker">UGC creator</span>
       <h1 class="hero-nome">${nome}</h1>
       ${pinceladaSVG}
@@ -520,26 +520,21 @@ function montarCapa() {
     <div class="hero-foto">
       ${blobSVG}
       <div class="foto-frame" id="fotoCapa"></div>
-      ${olhoSVG}${riscoPretoSVG}${pontosSVG}
+      ${pontosSVG}
     </div>`;
-  foto($('#fotoCapa'), DADOS.fotoCapa, 'Foto de ' + DADOS.nome, 'Retrato com rosto, luz natural e ambiente real. Sem selfie: a capa mostra o seu nível · midia/capa.jpg');
+  foto($('#fotoCapa'), DADOS.fotoCapa, 'Foto de ' + DADOS.nome, 'Retrato com rosto, luz natural e ambiente real · midia/capa.jpg');
 }
 
 function montarSobre() {
-  const paragrafos = (DADOS.sobreTexto || []).map(t => t ? `<p>${esc(t)}</p>` : lacunaTexto('Conte sua rotina e por que as marcas do seu nicho combinam com você')).join('');
+  const paragrafos = (DADOS.sobreTexto || []).filter(Boolean).map(t => `<p>${esc(t)}</p>`).join('') || lacunaTexto('Escreva aqui quem você é');
   $('#sobreBox').innerHTML = `
-    <div class="sobre-foto">${coroaSVG}<div class="foto-frame" id="fotoSobre"></div></div>
+    <div class="sobre-foto"><div class="foto-frame" id="fotoSobre"></div></div>
     <div class="sobre-txt">
       <span class="kicker">Sobre mim</span>
-      <h2>Conteúdo com estratégia. Vídeo com <span class="mao">alma.${risco('#E5482A', 4)}</span></h2>
+      <h2>Conteúdo com estratégia. Vídeo com <span class="mao">alma.${risco('#403F6F', 4)}</span></h2>
       ${paragrafos}
-      <p class="assinatura">${esc(DADOS.nome)}</p>
-      <div class="sobre-rodape">
-        <span class="selo-metodo"><b>✸</b> Formado no Método Profissão do Futuro · aluno da Rafa Chagas</span>
-        <div class="circulo-am">aluno da Rafa Chagas · formado no método ✸</div>
-      </div>
     </div>`;
-  foto($('#fotoSobre'), DADOS.fotoSobre, DADOS.nome + ' no dia a dia', 'Foto sua no dia a dia, gravando ou editando · midia/sobre.jpg');
+  foto($('#fotoSobre'), DADOS.fotoSobre, DADOS.nome + ' no dia a dia', 'Foto sua no dia a dia, gravando · midia/sobre.jpg');
 
   const difs = (DADOS.diferenciais || []).map(d => `<div class="dif">${ICO[d.icone] || ICO.alvo}<h3>${esc(d.titulo)}</h3><p>${esc(d.texto)}</p></div>`).join('');
   const nums = (DADOS.provas || []).map(p => `<div><strong>${esc(p.numero)}</strong><span>${esc(p.texto)}</span></div>`).join('');
@@ -557,26 +552,32 @@ function montarFaixaMarcas() {
 
 function legenda(v) {
   const nicho = v.nicho ? `<span>${esc(v.nicho)}</span>` : '';
-  const formato = v.formato ? `<span>${esc(v.formato)}</span>` : '<span class="falta">formato: ADS, review, unboxing...</span>';
+  const formato = v.formato ? `<span>${esc(v.formato)}</span>` : '';
   return `<div class="cap">${esc(v.titulo || 'Título do vídeo')} <span class="seta">→</span></div><div class="tags">${nicho}${formato}</div>`;
 }
 
 function montarDestaques() {
+  const lista = DADOS.destaques || [];
   $('#destBox').innerHTML = `
     <div class="destaques-intro">
-      <span class="kicker">Destaques</span>
-      <h2>Meus melhores vídeos</h2>
-      ${ondinhaSVG}
-      <p>Os três que eu mostraria primeiro pra qualquer marca. Clique pra ver com som.</p>
-      <a class="btn btn-am" href="#nichos">Ver por nicho →</a>
+      <div>
+        <span class="kicker">Destaques</span>
+        <h2>Meus melhores vídeos</h2>
+        ${ondinhaSVG}
+      </div>
+      <div>
+        <p>Um vídeo de cada nicho, os que eu mostraria primeiro pra qualquer marca. Clique pra ver com som.</p>
+        <a class="btn btn-am" href="#nichos">Ver por nicho →</a>
+      </div>
     </div>
     <div class="dest-grid" id="destGrid"></div>`;
   const grid = $('#destGrid');
-  for (let i = 0; i < 3; i++) {
-    const v = (DADOS.destaques || [])[i] || {};
+  const total = Math.max(4, lista.length);
+  for (let i = 0; i < total; i++) {
+    const v = lista[i] || {};
     const card = document.createElement('article'); card.className = 'vcard';
-    const moldura = document.createElement('div'); moldura.className = 'moldura c' + i;
-    const box = caixaVideo(v, { dica: `Os melhores na frente, não os mais recentes · midia/destaques/${i + 1}.mp4`, autoplay: i === 0 });
+    const moldura = document.createElement('div'); moldura.className = 'moldura c' + (i % 3);
+    const box = caixaVideo(v, { dica: 'Os melhores na frente, não os mais recentes', autoplay: i === 0 });
     if (v.res) { const r = document.createElement('span'); r.className = 'res'; r.textContent = '✸ ' + v.res; box.appendChild(r); }
     moldura.appendChild(box); card.appendChild(moldura);
     card.insertAdjacentHTML('beforeend', legenda(v));
@@ -589,7 +590,7 @@ function montarNichos() {
   $('#nichosBox').innerHTML = `
     <div class="nichos-topo">
       <span class="kicker">Conteúdo por nichos</span>
-      <h2>Ache o vídeo do <span class="mao">seu nicho${risco('#E5482A', 4)}</span></h2>
+      <h2>Ache o vídeo do <span class="mao">seu nicho${risco('#403F6F', 4)}</span></h2>
     </div>
     <div class="tabs" role="tablist" aria-label="Nichos">${lista.map((n, i) => `<button class="tab" role="tab" id="tab-${slug(n.nome)}" aria-selected="${i === 0}" aria-controls="painelNicho" data-i="${i}">${esc(n.nome)}</button>`).join('')}</div>
     <div id="painelNicho" role="tabpanel"></div>`;
@@ -621,7 +622,7 @@ function montarFalam() {
     const d = (DADOS.elogios || [])[i] || {};
     let corpo;
     if (d.texto) corpo = `<blockquote>“${esc(d.texto)}”</blockquote>`;
-    else if (d.print) corpo = `<img src="${esc(d.print)}" alt="Depoimento de ${esc(d.marca)}">`;
+    else if (d.print) corpo = `<img src="${esc(d.print)}" alt="Feedback ${d.marca ? 'de ' + esc(d.marca) : 'de marca'}" data-print="1">`;
     else corpo = lacunaTexto('cole aqui a frase ou o print real da marca');
     const marca = d.marca ? `<span class="depo-marca">${esc(d.marca)}</span>` : '';
     const det = d.detalhe ? `<span class="depo-det">${esc(d.detalhe)}</span>` : '';
@@ -631,25 +632,29 @@ function montarFalam() {
   $('#falamBox').innerHTML = `
     <div class="falam-topo">
       <h2><span class="aspas" aria-hidden="true">“</span>O que as marcas falam</h2>
-      <div class="selo-branco">${seloSVG('FEEDBACK ✸ REAL ✸ FEEDBACK ✸ REAL ✸ ', '#FBF6EA', '#E5482A', 'seloFeedback')}<span class="miolo">✸</span></div>
+      <span class="feedback-mao">feedback</span>
     </div>
     <div class="depos">${depos}</div>
-    <div class="atendidas"><span class="kicker">Marcas que já atendi</span><ul>${marcas}</ul></div>`;
+    <div class="atendidas"><span class="kicker">Marcas que já atendi</span><ul>${marcas}<li class="entre">e entre outras</li></ul></div>`;
+  document.querySelectorAll('#falamBox img[data-print]').forEach(im => {
+    im.addEventListener('click', () => abrirPrint(im.src, im.alt));
+    im.addEventListener('error', () => im.replaceWith(Object.assign(document.createElement('div'), { className: 'ph-texto', textContent: 'cole aqui a frase ou o print real da marca' })));
+  });
 }
 
 function montarContato() {
-  const c = linkContato(); const ig = linkInstagram();
+  const c = linkContato(); const ig = linkInstagram(); const tk = String(DADOS.tiktok || '').trim();
   const temForm = !!String(DADOS.formspree || '').trim();
-  const duvidas = (DADOS.duvidas || []).map(d => `<div class="duvida"><h3>${esc(d.pergunta)}</h3>${d.resposta ? `<p>${esc(d.resposta)}</p>` : lacunaTexto(d.dica || 'Escreva aqui a sua regra')}</div>`).join('');
+  const perguntas = (DADOS.duvidas || []).map(d => `<div class="duvida"><h3>${esc(d)}</h3></div>`).join('');
   $('#contatoBox').innerHTML = `
     <div class="contato-grid${temForm ? '' : ' sem-form'}">
       <div class="contato-chamado">
         <span class="kicker">Contato</span>
-        <h2>Bora trabalhar <span class="mao">juntos?${risco('#E5482A', 4)}</span></h2>
+        <h2>Bora trabalhar <span class="mao">juntos?${risco('#403F6F', 4)}</span></h2>
         <p>Me conta o produto e o prazo. Eu volto com ideia de gancho e orçamento.</p>
         <div class="botoes">
           <a class="btn btn-am" href="${c.href}" target="_blank" rel="noopener">${c.rotulo}</a>
-          ${ig ? `<a class="btn btn-ct" href="${ig}" target="_blank" rel="noopener">Instagram →</a>` : ''}
+          ${ig ? `<a class="btn btn-ct" href="${esc(ig)}" target="_blank" rel="noopener">Instagram →</a>` : ''}
         </div>
       </div>
       ${temForm ? `
@@ -664,17 +669,25 @@ function montarContato() {
             <div class="campo"><label for="f-zap">WhatsApp</label><input id="f-zap" name="whatsapp" type="tel" required autocomplete="tel"></div>
             <input class="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
           </div>
-          <button class="btn btn-pr" type="submit">Enviar pedido →</button>
+          <button class="btn btn-am" type="submit">Enviar pedido →</button>
           <div class="form-erro" id="formErro" hidden></div>
         </form>
       </div>` : ''}
     </div>
-    <div class="duvidas">${duvidas}</div>`;
+    <div class="duvidas">${perguntas}</div>
+    ${DADOS.respostaDuvidas ? `<p class="resposta-unica"><span class="mao">Pra tudo isso:</span> ${esc(DADOS.respostaDuvidas)}</p>` : ''}`;
   if (temForm) ligarForm(c);
 
-  $('#faixaAm').innerHTML = `
-    <h2>Bora fazer um vídeo que <span class="mao">vende?${risco('#151515', 4)}</span></h2>
-    <div class="faixa-am-acao"><a class="btn btn-pr" href="${c.href}" target="_blank" rel="noopener">${c.rotulo}</a>${explosaoSVG()}</div>`;
+  $('#faixaSangue').innerHTML = `
+    <h2>Bora fazer um vídeo que <span class="mao">vende?${risco('#403F6F', 4)}</span></h2>
+    <div class="faixa-acao">
+      <a class="btn btn-am" href="${c.href}" target="_blank" rel="noopener">${c.rotulo}</a>
+      <div class="redes">
+        ${c.tipo === 'whatsapp' ? `<a href="${c.href}" target="_blank" rel="noopener" aria-label="WhatsApp">${ICO.zap}</a>` : ''}
+        ${ig ? `<a href="${esc(ig)}" target="_blank" rel="noopener" aria-label="Instagram">${ICO.insta}</a>` : ''}
+        ${tk ? `<a href="${esc(tk)}" target="_blank" rel="noopener" aria-label="TikTok">${ICO.tiktok}</a>` : ''}
+      </div>
+    </div>`;
 
   const z = $('#zapFixo'); z.href = c.href; z.innerHTML = c.tipo === 'whatsapp' ? ICO.zap : '<span style="font-size:22px">✉</span>';
   if (c.tipo !== 'whatsapp') z.setAttribute('aria-label', 'Mandar e-mail');
@@ -700,7 +713,7 @@ function ligarForm(c) {
 }
 
 function montarRodape() {
-  $('#rodape').innerHTML = `<span class="logo">${esc(DADOS.nome)} <span>✸</span></span><p>UGC creator · aluno da Rafa Chagas</p>`;
+  $('#rodape').innerHTML = `<span class="logo">${nomeLogo()}</span><p>UGC creator</p>`;
 }
 
 /* abre direto num nicho com ?c=nome-do-nicho */
@@ -713,7 +726,7 @@ function abrirNichoDoLink() {
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   const rolar = () => {
     const html = document.documentElement, antes = html.style.scrollBehavior;
-    html.style.scrollBehavior = 'auto'; // pula direto, sem animação
+    html.style.scrollBehavior = 'auto';
     window.scrollTo(0, $('#nichos').getBoundingClientRect().top + window.scrollY - 70);
     html.style.scrollBehavior = antes;
   };
@@ -741,8 +754,11 @@ const DADOS = {
   // Seu nome: aparece no menu, na capa, na assinatura e no rodapé.
   nome: 'Julia Bueno',
 
-  // Seu @ do Instagram (com ou sem @).
-  instagram: '@byjuliabuenoo',
+  // Link do seu Instagram (ou só o @).
+  instagram: 'https://www.instagram.com/byjuliabuenoo?lqvp=bjUyYXBqMzh1azNv&utm_source=qr',
+
+  // Link do seu TikTok. Vazio = o ícone não aparece.
+  tiktok: 'https://www.tiktok.com/@dailydaju09?_r=1&_t=ZS-9C8llpQmYEQ',
 
   // WhatsApp com DDD, só números. Se ficar vazio, os botões viram e-mail.
   whatsapp: '16991465005',
@@ -750,8 +766,7 @@ const DADOS = {
   // E-mail de contato (usado se não tiver WhatsApp).
   email: 'jubuenocreator@hotmail.com',
 
-  // Link do site depois de publicado (ex.: https://juliabueno.vercel.app).
-  // Se mudar o endereço, troque também og:url e og:image lá no topo do arquivo.
+  // Link do site. Se mudar o endereço, troque também og:url e og:image lá no topo do arquivo.
   site: 'https://juliabuenocreator.github.io/UGC/',
 
   // Endereço do formulário do Formspree, no formato https://formspree.io/f/xxxxxxx
@@ -762,89 +777,90 @@ const DADOS = {
   umami: '',
 
   // Aparece na capa: "UGC creator de ..."
-  nichosResumo: 'beleza, skincare, cabelo, moda, casa, fitness, suplementos e maternidade',
+  nichosResumo: 'beleza, wellness, maternidade e casa',
 
   // Sua frase do que você faz pela marca.
   frase: 'Cada vídeo meu nasce de um gancho pensado para o seu produto, sem unboxing genérico e sem roteiro repetido',
 
-  // Os 3 números da capa (e da faixa preta).
+  // Os 3 números da capa (e da faixa azul).
   provas: [
     { numero: '+40', texto: 'vídeos gravados' },
     { numero: '+30', texto: 'marcas atendidas' },
-    { numero: '7 dias', texto: 'prazo de entrega' }
+    { numero: '5 dias', texto: 'prazo de entrega' }
   ],
 
-  // Suas fotos (coloque os arquivos na pasta midia).
+  // Suas fotos (na pasta midia).
   fotoCapa: 'midia/capa.jpg',
   fotoSobre: 'midia/sobre.jpg',
 
-  // Texto do Sobre mim, em primeira pessoa. Cada item é um parágrafo.
-  // Deixe '' para ver a lacuna com dica.
+  // Texto do Sobre mim. Cada item é um parágrafo.
   sobreTexto: [
-    'Sou a Julia Bueno, UGC creator em Franca (SP). Gravo vídeos pra marcas de beleza, skincare, cabelo, moda, casa, fitness, suplementos e maternidade.',
-    '' // ← sua rotina e por que as marcas do seu nicho combinam com você
+    'Sou a Julia Bueno, UGC creator em Franca (SP), 29 anos. Gravo vídeos para o nicho de beleza, wellness, maternidade e casa, já trabalhei com mais de 30 marcas e faço conteúdo em diversos formatos.'
   ],
 
   // Seus 3 diferenciais. icone: 'alvo', 'roteiro' ou 'edicao'.
   diferenciais: [
     { icone: 'alvo', titulo: 'Estudo a dor do cliente', texto: 'Antes de gravar, entendo o que trava a compra do cliente da sua marca.' },
-    { icone: 'roteiro', titulo: 'Roteiro meu, aprovado por você', texto: 'Eu escrevo o roteiro e a marca aprova antes de eu ligar a câmera.' },
+    { icone: 'roteiro', titulo: 'Roteiro meu, aprovado por você', texto: 'Eu escrevo o roteiro e a marca aprova antes de começar as gravações.' },
     { icone: 'edicao', titulo: 'Edição pronta pra anúncio', texto: 'Gancho forte nos primeiros segundos e som tratado, pronto pra subir.' }
   ],
 
-  // Seus 3 MELHORES vídeos (o primeiro é o mais forte e toca sozinho).
-  // titulo, nicho, formato (ADS, review, unboxing, tutorial, nativo),
-  // video (.mp4 na pasta midia/destaques), capa (imagem opcional) e
-  // res (resultado real, ex.: '116 vendas'; vazio = sem selo).
+  // Destaques: um vídeo de cada nicho (o primeiro toca sozinho).
+  // titulo, nicho, formato (ADS, review, unboxing, tutorial, nativo), video (.mp4),
+  // capa (imagem opcional) e res (resultado real, ex.: '116 vendas'; vazio = sem selo).
   destaques: [
-    { titulo: 'Linha City Pro com Whey Protein', nicho: 'Wellness', formato: '', video: 'midia/destaques/1.mp4', capa: '', res: '' },
-    { titulo: 'Perfume Lily', nicho: 'Beleza', formato: '', video: 'midia/destaques/2.mp4', capa: '', res: '' },
-    { titulo: 'Downy Flor de Baunilha', nicho: 'Casa', formato: '', video: 'midia/destaques/3.mp4', capa: '', res: '' }
+    { titulo: 'Linha City Pro com Whey Protein', nicho: 'Wellness', formato: '', video: 'midia/nichos/wellness/city-posto.mp4', capa: '', res: '' },
+    { titulo: 'Natura Todo Dia', nicho: 'Beleza', formato: '', video: 'midia/destaques/beleza.mp4', capa: '', res: '' },
+    { titulo: 'Downy Flor de Baunilha', nicho: 'Casa', formato: '', video: 'midia/nichos/casa/downy.mp4', capa: '', res: '' },
+    { titulo: 'Huggies - Linha Banho Baby', nicho: 'Maternidade', formato: '', video: 'midia/nichos/maternidade/huggies.mp4', capa: '', res: '' }
   ],
 
-  // Uma aba por nicho. O link ?c=nome-do-nicho abre direto na aba
-  // (ex.: ?c=casa-e-decoracao). Cada nicho precisa de pelo menos 3 vídeos.
-  // Coloque os arquivos em midia/nichos/nome-do-nicho/ e liste aqui.
+  // Uma aba por nicho, nesta ordem. O link ?c=nome-do-nicho abre direto na aba (ex.: ?c=wellness).
   nichos: [
     { nome: 'Beleza', videos: [
-      { titulo: 'Perfume Lily', formato: '', video: 'midia/destaques/2.mp4' }
+      { titulo: 'Ultra Bond Reset · Eudora', video: 'midia/nichos/beleza/eudora-ultra-bond-reset.mp4' },
+      { titulo: 'Mega Crescimento - Seda', video: 'midia/nichos/beleza/seda.mp4' },
+      { titulo: 'Lily · O Boticário', video: 'midia/nichos/beleza/lily-o-boticario.mp4' },
+      { titulo: 'Campanha Natura Recicla', video: 'midia/nichos/beleza/natura-recicla.mp4' },
+      { titulo: 'Arraso di Parfum', video: 'midia/nichos/beleza/arraso-di-parfum.mp4' },
+      { titulo: 'Protetor solar · Avon', video: 'midia/nichos/beleza/avon-protetor-solar.mp4' }
     ] },
-    { nome: 'Skincare', videos: [] },
-    { nome: 'Cabelo', videos: [] },
-    { nome: 'Moda', videos: [] },
-    { nome: 'Casa e decoração', videos: [
-      { titulo: 'Downy Flor de Baunilha', formato: '', video: 'midia/destaques/3.mp4' }
+    { nome: 'Wellness', videos: [
+      { titulo: 'City Posto', video: 'midia/nichos/wellness/city-posto.mp4' },
+      { titulo: 'Studio Danilo Tancredi', video: 'midia/nichos/wellness/studio-danilo-tancredi.mp4' },
+      { titulo: 'Glutationa', video: 'midia/nichos/wellness/glutationa.mp4' },
+      { titulo: 'NAC', video: 'midia/nichos/wellness/nac.mp4' }
     ] },
-    { nome: 'Fitness', videos: [] },
-    { nome: 'Suplementos', videos: [
-      { titulo: 'Linha City Pro com Whey Protein', formato: '', video: 'midia/destaques/1.mp4' }
+    { nome: 'Maternidade', videos: [
+      { titulo: 'Huggies - Linha Banho Baby', video: 'midia/nichos/maternidade/huggies.mp4' },
+      { titulo: 'Flora Nativa', video: 'midia/nichos/maternidade/flora-nativa.mp4' },
+      { titulo: 'Bepantol Baby', video: 'midia/nichos/maternidade/bepantol-baby.mp4' }
     ] },
-    { nome: 'Maternidade', videos: [] }
+    { nome: 'Casa', videos: [
+      { titulo: 'Burguer Express', video: 'midia/nichos/casa/burguer-express.mp4' },
+      { titulo: 'Cif', video: 'midia/nichos/casa/cif.mp4' },
+      { titulo: 'Downy', video: 'midia/nichos/casa/downy.mp4' },
+      { titulo: 'Desejo & Sabor', video: 'midia/nichos/casa/desejo-e-sabor.mp4' }
+    ] }
   ],
 
-  // Depoimentos REAIS de marcas. texto (a frase), marca, detalhe (contexto).
-  // Se tiver o print, use print: 'midia/print1.jpg' no lugar do texto.
-  // Vazio = aparece o espaço com a dica.
+  // Feedbacks REAIS de marcas. texto (a frase) OU print (imagem), marca e detalhe (contexto).
   elogios: [
-    { texto: '', marca: '', detalhe: '' },
-    { texto: '', marca: '', detalhe: '' },
-    { texto: '', marca: '', detalhe: '' }
+    { print: 'midia/feedback/feedback1.jpg', marca: '', detalhe: '' },
+    { print: 'midia/feedback/feedback3.jpg', marca: '', detalhe: '' },
+    { print: 'midia/feedback/feedback2.jpg', marca: '', detalhe: '' }
   ],
 
   // Marcas que você já atendeu. Pra usar logo: { nome: 'Dove', logo: 'midia/logos/dove.png' }
   marcas: [
     'Dove', 'Eudora', 'O Boticário', 'Natura', 'Petre Cosmetics', "L'Oréal", 'Avon',
     'Huggies', 'Bepantol', 'Cif', 'Omo', 'Ada Nutracêuticos', 'Rexona', 'Seda',
-    'Tupperware', 'BigBoom', 'Downy', 'City Posto', 'Dasjju', 'Danilo Tancredi Studio Funcional'
+    'Tupperware', 'BigBoom', 'Downy', 'City Posto', 'Danilo Tancredi Studio Funcional'
   ],
 
-  // As 4 dúvidas do contato. resposta vazia = lacuna com a dica.
-  duvidas: [
-    { pergunta: 'Onde posso usar o conteúdo?', resposta: '', dica: 'Ex.: orgânico, anúncios pagos, site e e-commerce' },
-    { pergunta: 'Por quanto tempo?', resposta: '', dica: 'Ex.: 3, 6 ou 12 meses de uso em anúncio' },
-    { pergunta: 'Tem exclusividade?', resposta: '', dica: 'Ex.: exclusividade de segmento por X meses, sob consulta' },
-    { pergunta: 'Qual o prazo?', resposta: 'Entrego em até 7 dias.' }
-  ]
+  // As 4 dúvidas do contato e a resposta única que aparece embaixo delas.
+  duvidas: ['Onde posso usar o conteúdo?', 'Por quanto tempo?', 'Tem exclusividade?', 'Qual o prazo?'],
+  respostaDuvidas: 'vamos sentar, conversar e alinhar o melhor pra sua marca.'
 };
 </script>
 </body>
