@@ -420,7 +420,7 @@ function caixaVideo(v, opts) {
   vid.addEventListener('error', () => { faltando.push(v.video); vazio(opts.dica); });
   vid.addEventListener('playing', () => box.classList.add('tocando'));
   vid.addEventListener('pause', () => box.classList.remove('tocando'));
-  vid.src = v.video + '#t=0.1';
+  vid.src = v.video + (v.capa ? '' : '#t=0.1'); // com capa própria, a capa aparece até tocar
   box.appendChild(vid);
   const play = document.createElement('span'); play.className = 'play'; play.innerHTML = ICO.play; box.appendChild(play);
 
@@ -823,7 +823,9 @@ const DADOS = {
       { titulo: 'Lily · O Boticário', video: 'midia/nichos/beleza/lily-o-boticario.mp4' },
       { titulo: 'Campanha Natura Recicla', video: 'midia/nichos/beleza/natura-recicla.mp4' },
       { titulo: 'Arraso di Parfum', video: 'midia/nichos/beleza/arraso-di-parfum.mp4' },
-      { titulo: 'Protetor solar · Avon', video: 'midia/nichos/beleza/avon-protetor-solar.mp4' }
+      { titulo: 'Protetor solar · Avon', video: 'midia/nichos/beleza/avon-protetor-solar.mp4' },
+      { titulo: 'Floratta Blue Crystal · O Boticário', video: 'midia/nichos/beleza/floratta-blue-crystal.mp4' },
+      { titulo: 'Batom Power Stay · Avon', video: 'midia/nichos/beleza/batom-power-stay-avon.mp4', capa: 'midia/nichos/beleza/batom-power-stay-avon.jpg' }
     ] },
     { nome: 'Wellness', videos: [
       { titulo: 'City Posto', video: 'midia/nichos/wellness/city-posto.mp4' },
